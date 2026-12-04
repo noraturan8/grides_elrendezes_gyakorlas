@@ -1,0 +1,102 @@
+main {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-areas:
+        "header header header header header header"
+        "article article article article article nav"
+        "egyik egyik egyik masik masik masik"
+        "footer footer footer footer footer footer";
+}
+
+header {
+
+    grid-area: header;
+
+}
+
+nav {
+
+    grid-area: nav;
+
+}
+
+article {
+
+    grid-area: article;
+
+}
+
+.egyik {
+
+    grid-area: egyik;
+
+}
+
+.masik {
+
+    grid-area: masik;
+
+}
+
+footer {
+
+    grid-area: footer;
+
+}
+
+article section {
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+
+}
+
+nav ul {
+
+    list-style: none;
+    flex-direction: column;
+
+
+}
+
+nav li+li {
+    margin-top: 8px;
+}
+
+nav a {
+    display: block;
+    background-color: antiquewhite;
+    border: 1px solid orange;
+    border-radius: 5px;
+    color: green;
+    text-align: center;
+    text-decoration: none;
+    padding: 6px;
+    font-weight: bold;
+    justify-content: center;
+}
+
+@media (max-width: 700px) {
+
+    main {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "header"
+            "nav"
+            "article"
+            "egyik"
+            "masik"
+            "footer";
+    }
+
+    nav ul {
+        display: flex;
+        flex-direction: column;
+    }
+
+    article section {
+        grid-template-columns: 1fr;
+    }
+
+}
